@@ -14,6 +14,6 @@ With my UI web editor that runs fully in a webbrowser anyone can create mods for
 
 4. Click "Create Project" and you are done.
 
-When you want to save the project click the save button and it will download a .foj file. This file is both a mod and a project at the same time so use this file to load the mod into paper minecraft: forge
+When you want to save the project click the "Save" button and it will download a .foj file. This file is both a mod and a project at the same time so use this file to load the mod into paper minecraft: forge
 
 # The Basics
