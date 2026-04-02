@@ -1,3 +1,5 @@
 With my UI web editor that runs fully in a webbrowser anyone can create mods for the game
 
 # The Basics
+
+To get started open the Forge Studio which u can find by going to [the launcher's page](https://petbarik.github.io/papermc-forge) and going to the mods tab and cliking the button that says "Open Forge Studio" or by cliking on this link <https://petbarik.github.io/papermc-forge/studio>
