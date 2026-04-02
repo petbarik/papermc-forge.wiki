@@ -18,4 +18,10 @@ With my UI web editor that runs fully in a webbrowser anyone can create mods for
 
 When you want to save the project click the "Save" button and it will download a .foj file. This file is both a mod and a project at the same time so use this file to load the mod into paper minecraft: forge or open it with the Forge Studio
 
+
+
 # The Basics
+
+By clicking the "New" button in the toolbar you will see options: "Block", "Item", "Recipe", "Texture". These are hopefully self explanatory.
+
+You propably want to start by adding a texture giving a name for it and then continue by adding, blocks, items and even recipies.
