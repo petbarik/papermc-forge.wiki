@@ -8,7 +8,11 @@ With my UI web editor that runs fully in a webbrowser anyone can create mods for
 
 2. After opening the Studio you will see options: create and open -project. And you guessed it right, click the "create new project" button.
 
+<img width="843" height="631" alt="image" src="https://github.com/user-attachments/assets/d43be199-9df2-497c-b71d-7d07fbf0918f" />
+
 3. The "Project Name" is the mod name, the "Author" can be your name or group name, the last one is "Forge Version" and no this is not the mod version this is for which paper minecraft: forge version it can be played on (just leave it empty to automaticly choose the latest one).
+
+<img width="843" height="631" alt="image" src="https://github.com/user-attachments/assets/e7815b5b-ff20-4173-9051-62790bc6d62f" />
 
 4. Click "Create Project" and you are done.
 
