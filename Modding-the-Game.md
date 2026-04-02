@@ -1,7 +1,7 @@
 # Welcome to the papermc-forge modding guide!
 
 ## Step: 1
-Open the [PaperMC Forge Launcher](https://petbarik.github.io/papermc-forge) and select a version of the game or click the latest-release (or latest-beta) to open the game.
+Open the [PaperMC Forge Launcher](https://petbarik.github.io/papermc-forge/index.html) and select a version of the game or click the latest-release (or latest-beta) to open the game.
 
 ## Step: 2
 Get your self the mod you want to install.
